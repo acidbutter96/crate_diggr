@@ -5,12 +5,26 @@ description = "A DJ-minded AI agent for music discovery"
 authors = [
     {name = "DevButter",email = "contact@devbutter.tech"}
 ]
+packages = [{include = "crate_diggr"}]
 license = "MIT"
-requires-python = ">=3.12"
+requires-python = ">=3.12,<4.0.0"
 dependencies = [
+    "langchain (>=1.3.11,<2.0.0)",
+    "langgraph (>=1.2.7,<2.0.0)",
+    "pydantic (>=2.13.4,<3.0.0)",
+    "pydantic-settings (>=2.14.2,<3.0.0)"
 ]
 
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.1.1,<10.0.0)",
+    "notebook (>=7.6.0,<8.0.0)",
+    "ipython (>=9.15.0,<10.0.0)",
+    "mypy (>=2.1.0,<3.0.0)",
+    "ruff (>=0.15.20,<0.16.0)"
+]
