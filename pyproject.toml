@@ -1,6 +1,6 @@
 [project]
 name = "crate_diggr"
-version = "0.6.2"
+version = "0.7.0"
 description = "A DJ-minded AI agent for music discovery"
 authors = [
     {name = "DevButter",email = "contact@devbutter.tech"}
@@ -11,7 +11,8 @@ dependencies = [
     "langchain (>=1.3.11,<2.0.0)",
     "langgraph (>=1.2.7,<2.0.0)",
     "pydantic (>=2.13.4,<3.0.0)",
-    "pydantic-settings (>=2.14.2,<3.0.0)"
+    "pydantic-settings (>=2.14.2,<3.0.0)",
+    "fastapi (>=0.139.0,<0.140.0)"
 ]
 
 
