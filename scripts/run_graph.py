@@ -10,7 +10,7 @@ def main():
         }
     )
 
-    print(result)
+    # print(result)
 
 
 if __name__ == "__main__":
