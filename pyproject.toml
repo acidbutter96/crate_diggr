@@ -25,7 +25,8 @@ dev = [
     "notebook (>=7.6.0,<8.0.0)",
     "ipython (>=9.15.0,<10.0.0)",
     "mypy (>=2.1.0,<3.0.0)",
-    "ruff (>=0.15.20,<0.16.0)"
+    "ruff (>=0.15.20,<0.16.0)",
+    "poethepoet (>=0.47.1,<0.48.0)"
 ]
 
 
@@ -48,3 +49,12 @@ select = [
     "UP",  # modern Python upgrades
 ]
 ignore = []
+
+[tool.poe.tasks]
+lint = "ruff check ."
+lint-fix = "ruff check . --fix"
+test = "pytest tests"
+check = [
+    "lint",
+    "test"
+]
