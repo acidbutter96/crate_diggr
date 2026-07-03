@@ -9,6 +9,11 @@ def recommendation_node(state: MusicAgentState) -> MusicAgentState:
 
         if not listening_history:
             state["recommended_tracks"] = []
+            state["playlist_plan"] = {
+                "name": "CrateDiggr Recomendations",
+                "description": "No recommendations available yet. 😢",
+                "tracks": [],
+            }
             return state
 
         seed_track = listening_history[0]  # last played track is the seed
@@ -18,6 +23,15 @@ def recommendation_node(state: MusicAgentState) -> MusicAgentState:
                 "artist": seed_track["artist"],
             }
         )
+
         state["recommended_tracks"] = recommendations
+        state["playlist_plan"] = {
+            "name": "Crate Diggr Recommendations",
+            "description": (
+                f"Playlist based on {seed_track['name']}"
+                f" by {seed_track['artist']}."
+            ),
+            "tracks": recommendations,
+        }
 
     return state
