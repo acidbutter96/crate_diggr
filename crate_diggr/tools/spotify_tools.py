@@ -4,9 +4,22 @@ from langchain_core.tools import tool
 @tool
 def get_recent_tracks() -> list[dict]:
     """
-        New tool to fetch the user's recently played tracks from Spotify.
+        Get the user's recent tracks from Spotify.
+        This is a mock yet, but a day it will be a real one, watch out
+        hahahaha 🙅🏻‍♀️🤠
     """
-    return []
+    return [
+        {
+            "name": "Blue Monday",
+            "artist": "New Order",
+            "mood": "danceable dark synth",
+        },
+        {
+            "name": "Enjoy the Silence",
+            "artist": "Depeche Mode",
+            "mood": "dark electronic pop",
+        },
+    ]
 
 
 @tool

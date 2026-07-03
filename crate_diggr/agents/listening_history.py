@@ -1,18 +1,10 @@
 from crate_diggr.graph.state import MusicAgentState
+from crate_diggr.tools.spotify_tools import get_recent_tracks
 
 
 def listening_history_node(state: MusicAgentState) -> MusicAgentState:
-    state["listening_history"] = [
-        {
-            "name": "Blue Monday",
-            "artist": "New Order",
-            "mood": "danceable dark synth",
-        },
-        {
-            "name": "Enjoy the Silence",
-            "artist": "Depeche Mode",
-            "mood": "dark electronic pop",
-        },
-    ]
+    result = get_recent_tracks.invoke({})
+
+    state["listening_history"] = result
 
     return state
