@@ -2,7 +2,7 @@ from langchain_core.tools import tool
 
 
 @tool
-def get_fallback_recommendation() -> list[dict]:
+def get_fallback_recommendations() -> list[dict]:
     return [
         {
             "name": "Blue Monday",
