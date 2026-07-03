@@ -36,5 +36,6 @@ def recommend_tracks(
         recommended_tracks=result.get("recommended_tracks", []),
         playlist_plan=result["playlist_plan"],
         created_playlist_id=result.get("created_playlist_id"),
+        errors=result.get("errors", []),
         evaluation=result["evaluation"],
     )

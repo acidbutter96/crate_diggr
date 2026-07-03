@@ -1,6 +1,6 @@
 [project]
 name = "crate_diggr"
-version = "0.9.2"
+version = "0.9.3"
 description = "A DJ-minded AI agent for music discovery"
 authors = [
     {name = "DevButter",email = "contact@devbutter.tech"}
