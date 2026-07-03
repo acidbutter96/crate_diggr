@@ -27,6 +27,7 @@ class EvaluationResponse(BaseModel):
     has_playlist_plan: bool
     write_action_approved: bool
     playlist_created: bool
+    error_count: int
     quality_note: str
 
 
@@ -36,4 +37,5 @@ class RecommendationResponse(BaseModel):
     recommended_tracks: list[TrackRecommendation]
     playlist_plan: PlaylistPlan
     created_playlist_id: str | None
+    errors: list[str]
     evaluation: EvaluationResponse
