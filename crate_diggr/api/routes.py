@@ -26,6 +26,7 @@ def recommend_tracks(
     result = graph.invoke(
         {
             "user_request": payload.user_request,
+            "approved_for_write_actions": payload.approved_for_write_actions,
         }
     )
 
@@ -33,5 +34,7 @@ def recommend_tracks(
         user_request=result["user_request"],
         listening_history=result.get("listening_history", []),
         recommended_tracks=result.get("recommended_tracks", []),
+        playlist_plan=result["playlist_plan"],
+        created_playlist_id=result.get("created_playlist_id"),
         evaluation=result["evaluation"],
     )

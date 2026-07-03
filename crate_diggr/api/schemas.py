@@ -6,6 +6,7 @@ class RecommendationRequest(BaseModel):
         ...,
         examples=["Recommend dark synth songs based on my taste."],
     )
+    approved_for_write_actions: bool = False
 
 
 class TrackRecommendation(BaseModel):
@@ -14,9 +15,18 @@ class TrackRecommendation(BaseModel):
     reason: str
 
 
+class PlaylistPlan(BaseModel):
+    name: str
+    description: str
+    tracks: list[TrackRecommendation]
+
+
 class EvaluationResponse(BaseModel):
     recommendation_count: int
     has_recommendations: bool
+    has_playlist_plan: bool
+    write_action_approved: bool
+    playlist_created: bool
     quality_note: str
 
 
@@ -24,4 +34,6 @@ class RecommendationResponse(BaseModel):
     user_request: str
     listening_history: list[dict]
     recommended_tracks: list[TrackRecommendation]
+    playlist_plan: PlaylistPlan
+    created_playlist_id: str | None
     evaluation: EvaluationResponse
