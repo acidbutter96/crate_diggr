@@ -60,3 +60,4 @@ check = [
     "test"
 ]
 crate_evals = "python -m crate_diggr.evals.runner"
+diggr_api = "uvicorn crate_diggr.main:app --port 9990 --reload"
