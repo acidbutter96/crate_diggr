@@ -30,6 +30,9 @@ def search_similar_tracks(
     """
         Tool to search similar tracks
     """
+    if track_name == "FAIL":
+        raise RuntimeError("Simulated Spotify failure 👹")
+
     return [
         {
             "name": "A Forest",

@@ -3,6 +3,7 @@ from langchain_core.tools import tool
 
 @tool
 def get_fallback_recommendations() -> list[dict]:
+    """Return a safe set of recommendations when primary discovery fails."""
     return [
         {
             "name": "Blue Monday",
