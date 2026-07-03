@@ -12,4 +12,6 @@ class MusicAgentState(TypedDict):
     created_playlist_id: NotRequired[str | None]
 
     evaluation: NotRequired[dict]
+
     errors: NotRequired[list[str]]
+    used_fallback: NotRequired[bool]
