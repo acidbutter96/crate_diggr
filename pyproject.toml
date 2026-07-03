@@ -1,6 +1,6 @@
 [project]
 name = "crate_diggr"
-version = "0.6.1"
+version = "0.6.2"
 description = "A DJ-minded AI agent for music discovery"
 authors = [
     {name = "DevButter",email = "contact@devbutter.tech"}
@@ -28,7 +28,6 @@ dev = [
     "ruff (>=0.15.20,<0.16.0)",
     "poethepoet (>=0.47.1,<0.48.0)"
 ]
-
 
 [tool.pytest.ini_options]
 minversion = "9.1.1"
@@ -58,3 +57,4 @@ check = [
     "lint",
     "test"
 ]
+crate_evals = "python -m crate_diggr.evals.runner"

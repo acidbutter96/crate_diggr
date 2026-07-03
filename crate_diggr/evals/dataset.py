@@ -10,9 +10,9 @@ class EvalCase(TypedDict):
 
 
 def load_golden_dataset(
-    path: str = "crate_diggr/evals/golden_dataset.json",
+    path: str = "data/golden_dataset.json",
 ) -> list[EvalCase]:
-    dataset_path = Path(path)
+    dataset_path = Path(Path().resolve() / path)
 
     with dataset_path.open() as f:
         return json.load(f)
