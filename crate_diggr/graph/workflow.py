@@ -4,6 +4,7 @@ from crate_diggr.agents.evaluator import evaluator_node
 from crate_diggr.agents.listening_history import listening_history_node
 from crate_diggr.agents.playlist import playlist_node
 from crate_diggr.agents.recommendation import recommendation_node
+from crate_diggr.graph.routing import route_after_recommendation
 from crate_diggr.graph.state import MusicAgentState
 
 
@@ -20,7 +21,14 @@ def build_music_graph():
 
     graph.add_edge(START, "listening_history")
     graph.add_edge("listening_history", "recommendation")
-    graph.add_edge("recommendation", "playlist")
+    graph.add_conditional_edges(
+        "recommendation",
+        route_after_recommendation,
+        {
+            "playlist": "playlist",
+            "evaluator": "evaluator",
+        },
+    )
     graph.add_edge("playlist", "evaluator")
     graph.add_edge("evaluator", END)
 
