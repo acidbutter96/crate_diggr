@@ -6,6 +6,6 @@ class MusicAgentState(TypedDict):
 
     listening_history: NotRequired[list[dict]]
     recommended_tracks: NotRequired[list[dict]]
-    evaluation: NotRequired[list[dict]]
+    evaluation: NotRequired[dict]
 
     errors: NotRequired[list[str]]
