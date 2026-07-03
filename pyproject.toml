@@ -5,7 +5,6 @@ description = "A DJ-minded AI agent for music discovery"
 authors = [
     {name = "DevButter",email = "contact@devbutter.tech"}
 ]
-packages = [{include = "crate_diggr"}]
 license = "MIT"
 requires-python = ">=3.12,<4.0.0"
 dependencies = [
