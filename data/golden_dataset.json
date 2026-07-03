@@ -1,0 +1,22 @@
+[
+    {
+        "user_request": "Recommend dark synth songs based on my taste.",
+        "expected_min_recommendations": 3,
+        "expected_keywords": [
+            "dark",
+            "synth",
+            "electronic",
+            "post-punk"
+        ]
+    },
+    {
+        "user_request": "Find tracks similar to New Order and Depeche Mode.",
+        "expected_min_recommendations": 3,
+        "expected_keywords": [
+            "synth",
+            "dark",
+            "danceable",
+            "electronic"
+        ]
+    }
+]
